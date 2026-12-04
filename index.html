@@ -1,267 +1,175 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Golden Crust Bakery</title>
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f8f1e7;
-            color: #4b3025;
-        }
-
-        /* Navigation */
-        header {
-            background-color: #5c3b2e;
-            padding: 20px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        header h2 {
-            color: #fff2dc;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 18px;
-            font-size: 14px;
-        }
-
-        nav a:hover {
-            color: #e8bd8c;
-        }
-
-        /* Home */
-        .home {
-            text-align: center;
-            padding: 100px 20px;
-            background-color: #e8d2b8;
-        }
-
-        .home h1 {
-            font-size: 45px;
-            margin-bottom: 15px;
-        }
-
-        .home p {
-            font-size: 18px;
-            margin-bottom: 25px;
-        }
-
-        .home a {
-            background-color: #5c3b2e;
-            color: white;
-            padding: 12px 25px;
-            text-decoration: none;
-            border-radius: 5px;
-        }
-
-        /* General Sections */
-        section {
-            padding: 60px 30px;
-            text-align: center;
-        }
-
-        section h2 {
-            font-size: 30px;
-            margin-bottom: 25px;
-        }
-
-        /* About */
-        .about p {
-            max-width: 650px;
-            margin: auto;
-            line-height: 1.8;
-        }
-
-        /* Products */
-        .products {
-            background-color: #efe1cf;
-        }
-
-        .product-container {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 20px;
-        }
-
-        .product-card {
-            background-color: white;
-            width: 220px;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0 3px 8px #00000020;
-        }
-
-        .product-card img {
-            width: 100%;
-            height: 140px;
-            object-fit: cover;
-            border-radius: 8px;
-        }
-
-        .product-card h3 {
-            margin: 12px 0;
-        }
-
-        .price {
-            color: #a15b32;
-            font-weight: bold;
-        }
-
-        /* Gallery */
-        .gallery-container {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 15px;
-        }
-
-        .gallery-container img {
-            width: 250px;
-            height: 180px;
-            object-fit: cover;
-            border-radius: 10px;
-        }
-
-        /* Contact */
-        .contact {
-            background-color: #e8d2b8;
-        }
-
-        .contact p {
-            margin: 12px;
-        }
-
-        footer {
-            background-color: #5c3b2e;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
-
-        /* Mobile */
-        @media (max-width: 600px) {
-            header {
-                flex-direction: column;
-                gap: 15px;
-            }
-
-            nav a {
-                margin: 5px;
-                display: inline-block;
-            }
-
-            .home h1 {
-                font-size: 32px;
-            }
-        }
-    </style>
+    <title>Golden Crust Bakery | Home</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <!-- Navigation Bar -->
     <header>
-        <h2>Golden Crust Bakery</h2>
-<script src="script.js"></script>
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#products">Products</a>
-            <a href="#gallery">Gallery</a>
-            <a href="#contact">Contact</a>
-        </nav>
+        <div class="container header-inner">
+            <a class="brand" href="index.html">
+                <span class="logo">🥐</span>
+                <span>
+                    <strong>Golden Crust</strong>
+                    <small>BAKERY & BUSINESS</small>
+                </span>
+            </a>
+
+            <nav>
+                <ul class="nav-list">
+                    <li><a class="active" href="index.html">Home</a></li>
+                    <li><a href="inventory.html">Inventory & Sales</a></li>
+                    <li><a href="guide.html">How-To Guide</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <!-- Home Section -->
-    <section class="home" id="home">
-        <h1>Welcome to Golden Crust Bakery</h1>
-        <p>Freshly Baked, Made with Love!</p>
-        <a href="#products">Explore Our Products</a>
-    </section>
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div>
+                    <p class="eyebrow">IT 111 • FINAL PROJECT • TOPIC #17</p>
 
-    <!-- About Section -->
-    <section class="about" id="about">
-        <h2>About Us</h2>
+                    <h1>
+                        Fresh Ideas.<br>
+                        <span>Smarter Bakery</span> Management.
+                    </h1>
 
-        <p>
-            Welcome to Golden Crust Bakery! We offer delicious and freshly
-            baked bread, cakes, and pastries made with love.
-            Our goal is to bring happiness to every customer
-            through affordable and quality baked products.
-        </p>
-    </section>
+                    <p class="hero-text">
+                        Welcome to Golden Crust Bakery! This website demonstrates
+                        how Google Sheets can help a small bakery monitor product
+                        inventory and daily sales.
+                    </p>
 
-    <!-- Products Section -->
-    <section class="products" id="products">
-        <h2>Our Products</h2>
+                    <div class="hero-actions">
+                        <a href="inventory.html" class="button">
+                            Explore Inventory
+                        </a>
 
-        <div class="product-container">
+                        <a href="guide.html" class="text-link">
+                            View How-To Guide →
+                        </a>
+                    </div>
 
-            <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=500" alt="Fresh bread">
-                <h3>Fresh Bread</h3>
-                <p class="price">₱15.00</p>
+                    <p class="small-note">
+                        Educational project only. All sample products and sales
+                        are fictional.
+                    </p>
+                </div>
+
+                <div class="hero-art">
+                    <div class="bread-art">🥖 🥐 🍞</div>
+                    <div class="floating-note">
+                        ✓ Track your Stock and Sales
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container">
+            <div class="section-heading">
+                <p class="eyebrow">ABOUT THE PROJECT</p>
+                <h2>Good Records Help a Bakery Grow.</h2>
+                <p>
+                    Golden Crust Bakery uses a sample workflow to show how
+                    spreadsheet records can make business information easier
+                    to organize.
+                </p>
             </div>
 
-            <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500" alt="Chocolate cake">
-                <h3>Chocolate Cake</h3>
-                <p class="price">₱150.00</p>
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">🥖</div>
+                    <h3>Monitor Inventory</h3>
+                    <p>
+                        Record the starting stock, items sold, and remaining
+                        quantity for each bakery product.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Review Sales</h3>
+                    <p>
+                        Use spreadsheet formulas to calculate sales totals
+                        and summarize daily performance.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🧾</div>
+                    <h3>Organized Records</h3>
+                    <p>
+                        Use clear headings and regular updates to keep
+                        business records organized.
+                    </p>
+                </article>
             </div>
+        </section>
 
-            <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=500" alt="Croissant">
-                <h3>Croissant</h3>
-                <p class="price">₱35.00</p>
+        <section class="highlight-section">
+            <div class="container highlight-grid">
+                <div>
+                    <p class="eyebrow">PROJECT OBJECTIVES</p>
+                    <h2>What This Website Teaches</h2>
+
+                    <ul class="check-list">
+                        <li>Explain how Google Sheets supports inventory monitoring.</li>
+                        <li>Demonstrate a sample bakery inventory table.</li>
+                        <li>Show basic formulas for calculating sales.</li>
+                        <li>Promote accurate and organized business records.</li>
+                    </ul>
+                </div>
+
+                <aside class="topic-card">
+                    <span class="topic-number">17</span>
+                    <p class="eyebrow">PRESCRIBED TOPIC</p>
+                    <h3>Google Sheets for Inventory and Sales Monitoring</h3>
+                    <p>
+                        Google Sheets is the featured productivity tool
+                        in this project.
+                    </p>
+
+                    <a href="https://www.google.com/sheets/about/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Learn About Google Sheets →
+                    </a>
+                </aside>
             </div>
+        </section>
+    </main>
 
-        </div>
-    </section>
-
-    <!-- Gallery Section -->
-    <section id="gallery">
-        <h2>Our Gallery</h2>
-
-        <div class="gallery-container">
-            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=500" alt="Bread">
-            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500" alt="Cake">
-            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=500" alt="Pastries">
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-        <h2>Contact Us</h2>
-
-        <p>📍 Location: PRK 8 Ising Carmen Davao Del Norte</p>
-        <p>📞 Phone: 0997 198 8710</p>
-        <p>📧 Email: golden crustbakery@email.com</p>
-        <p>🕒 Opening Hours: 8:00 AM - 8:00 PM</p>
-    </section>
-
-    <!-- Footer -->
     <footer>
-        <p>© 2026 
-        </p> Golden Crust Bakery. All Rights Reserved.</p>
-        <p>Freshly Baked, Made with Love!</p>
+        <div class="container footer-grid">
+            <div>
+                <h3>🥐 Golden Crust Bakery</h3>
+                <p>A student project about inventory and sales monitoring.</p>
+            </div>
+
+            <div>
+                <h3>Explore</h3>
+                <a href="inventory.html">Inventory & Sales</a>
+                <a href="guide.html">How-To Guide</a>
+            </div>
+
+            <div>
+                <h3>Project Details</h3>
+                <p>IT 111 – Introduction to Computing</p>
+                <p>Topic #17 – Google Sheets</p>
+                <p>Members: [Member 1], [Member 2], [Member 3]</p>
+            </div>
+        </div>
+
+        <div class="copyright">
+            © 2026 Golden Crust Bakery Student Project.
+        </div>
     </footer>
 
 </body>
 </html>
-
